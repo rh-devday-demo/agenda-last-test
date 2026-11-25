@@ -1,0 +1,29 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: agenda-last-test
+  description: Agenda application for Developer Day Vienna
+  annotations:
+    github.com/project-slug: rh-devday-demo/agenda-last-test
+    backstage.io/source-location: url:https://github.com/rh-devday-demo/agenda-last-test
+    backstage.io/kubernetes-id: agenda-last-test
+    tekton.dev/cicd: "true"
+  tags: [nodejs, devspaces, ai-agent]
+  links:
+    - url: https://devspaces.apps.aro.cluster.8z6sv.uksouth.aroapp-hcp.io/#https://github.com/rh-devday-demo/agenda-last-test?ai-provider=opencodeai/opencode
+      title: Open in Dev Spaces
+      icon: code
+    - url: https://argocd-server-agenda-last-test-gitops.apps.aro.cluster.8z6sv.uksouth.aroapp-hcp.io/applications/agenda-last-test-gitops/agenda-last-test
+      title: Argo CD (team instance)
+      icon: dashboard
+    - url: https://console-openshift-console.apps.aro.cluster.8z6sv.uksouth.aroapp-hcp.io/pipelines/ns/agenda-last-test-ci
+      title: Pipelines (OpenShift console)
+      icon: dashboard
+    - url: https://console-openshift-console.apps.aro.cluster.8z6sv.uksouth.aroapp-hcp.io/topology/ns/agenda-last-test-dev
+      title: Topology (OpenShift console)
+      icon: dashboard
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-devday
+  system: devday-platform
